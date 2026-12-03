@@ -77,7 +77,7 @@ const Hero = () => {
         })
     })
 
-    const getVideoSrc = (index) => `../public/videos/hero-${index}.mp4`
+    const getVideoSrc = (index) => `https://ik.imagekit.io/spwnmf8ha/zentry/videos/hero-${index}.webm/ik-video.mp4`
 
     return (
         <div className="relative h-dvh w-screen overflow-x-hidden">

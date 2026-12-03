@@ -1,11 +1,11 @@
 import React from 'react'
-import Navbar from './components/Navbar'
-import Hero from './sections/Hero'
-import About from './sections/About'
-import Features from './sections/Features'
-import Story from './sections/Story'
-import Contact from './sections/Contact'
-import Footer from './sections/Footer'
+const Navbar = React.lazy(() => import('./components/Navbar'));
+const Hero = React.lazy(() => import('./sections/Hero'));
+const About = React.lazy(() => import('./sections/About'));
+const Features = React.lazy(()=> import('./sections/Features'));
+const Story = React.lazy(() => import('./sections/Story'));
+const Contact = React.lazy(() => import('./sections/Contact'));
+const Footer = React.lazy(() => import('./sections/Footer'));
 
 const App = () => {
   return (

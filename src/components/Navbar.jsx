@@ -61,7 +61,7 @@ const Navbar = () => {
             <header className="absolute top-1/2 w-full -translate-y-1/2">
                 <nav className='flex size-full items-center justify-between p-4'>
                     <div className="flex items-center gap-7">
-                        <img src="./public/img/logo.png" alt="logo" className="w-10" />
+                        <img src="https://ik.imagekit.io/spwnmf8ha/zentry/images/logo.png?updatedAt=1796305199478" alt="logo" className="w-10" />
                         <Button
                             id="product-button"
                             title="Products"
@@ -79,7 +79,7 @@ const Navbar = () => {
                         </div>
 
                         <button onClick={toggleAudioIndicator} className="ml-10 flex items-center space-x-0.5 cursor-pointer">
-                            <audio ref={audioElementRef} className="hidden" src="./public/audio/loop.mp3" loop />
+                            <audio ref={audioElementRef} className="hidden" src="https://ik.imagekit.io/spwnmf8ha/zentry/audio/loop.mp3?updatedAt=1796305236046" loop />
                                 
                                 {[1, 2, 3, 4].map((bar) => (
                                     <div
