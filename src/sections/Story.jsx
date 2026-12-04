@@ -65,7 +65,7 @@ const Story = () => {
                                     onMouseUp={handleMouseLeave}
                                     onMouseEnter={handleMouseLeave}
                                     onMouseMove={handleMouseMove}
-                                    src="/img/entrance.webp"
+                                    src="https://ik.imagekit.io/spwnmf8ha/zentry/images/entrance.webp"
                                     alt="entrance"
                                     className="object-contain"
                                 />

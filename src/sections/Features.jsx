@@ -1,61 +1,12 @@
-import React, { useRef, useState } from 'react'
-import { TiLocationArrow } from 'react-icons/ti'
+import React from 'react'
+const TiLocationArrow = React.lazy(() =>
+    import('react-icons/ti').then(module => ({
+        default: module.TiLocationArrow
+    }))
+);
+const BentoTilt = React.lazy(() => import('../components/BentoTilt'));
+const BentoCard = React.lazy(() => import('../components/BentoCard'));
 
-
-const BentoTilt = ({children, className=""})=>{
-
-    const [transformStyle, setTransformStyle] = useState("");
-    const itemRef = useRef();
-
-    const handleMouseMove = (e) => {
-        if(!itemRef.current) return;
-
-        const { left, top, width, height } = itemRef.current.getBoundingClientRect();
-
-        const relativeX = (e.clientX - left) / width;
-        const relativeY = (e.clientX - top) / height;
-
-        const tiltX = (relativeY - 0.5) * 5
-        const tiltY = (relativeX - 0.5) * -5
-
-        const newTransform = `perspective(700px) rotateX(${tiltX}deg) rotateY(${tiltY}deg) scale3d(0.98, 0.98, 0.98)`
-
-        setTransformStyle(newTransform)
-    }
-
-    const handleMouseLeave = () => {
-        setTransformStyle("");
-    }
-
-    return (
-        <div className={className} ref={itemRef} onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} style={{transform: transformStyle}}>
-            {children}
-        </div>
-    )
-}
-
-
-const BentoCard = ({ src, title, description }) => {
-    return (
-        <div className="relative size-full">
-            <video
-                src={src}
-                loop
-                muted
-                autoPlay
-                className="absolute left-0 top-0 size-full rounded-md object-cover object-center"
-            />
-            <div className="relative z-10 flex size-full flex-col justify-between p-5 text-blue-50">
-                <div>
-                    <h1 className="bento-title special-font">{title}</h1>
-                    {description && (
-                        <p className="mt-3 max-w-64 text-xs md:text-base">{description}</p>
-                    )}
-                </div>
-            </div>
-        </div>
-    )
-}
 
 const Features = () => {
     return (
@@ -79,7 +30,7 @@ const Features = () => {
 
                 <div className="grid h-[135vh] grid-cols-2 grid-rows-3 gap-7 ">
                     <BentoTilt className="bento-titl_1 row-span-1 col-span-2 md:col-span-1 md:row-span-2">
-                        <BentoCard 
+                        <BentoCard
                             src="https://ik.imagekit.io/spwnmf8ha/zentry/videos/feature-2.webm/ik-video.mp4"
                             title={<>zig<b>m</b>a</>}
                             description="An anime and gaming-inspired NFT collection - the IP primed for expansion."
@@ -87,7 +38,7 @@ const Features = () => {
                     </BentoTilt>
 
                     <BentoTilt className="bento-tilt_1 row-span-1 ms-32 md:col-span-1 md:ms-0">
-                        <BentoCard 
+                        <BentoCard
                             src="https://ik.imagekit.io/spwnmf8ha/zentry/videos/feature-3.webm/ik-video.mp4"
                             title={<>n<b>e</b>xus</>}
                             description="A gamified social hub, adding a new dimension of play to social interaction for Web3 communities."
@@ -95,7 +46,7 @@ const Features = () => {
                     </BentoTilt>
 
                     <BentoTilt className="bento-tilt_1 me-14 md:col-span-1 md:me-0">
-                        <BentoCard 
+                        <BentoCard
                             src="https://ik.imagekit.io/spwnmf8ha/zentry/videos/feature-4.webm/ik-video.mp4"
                             title={<>az<b>u</b>l</>}
                             description="A cross-world AI Agent - elevating your gameplay to be  more fun and productive."
@@ -106,12 +57,12 @@ const Features = () => {
                         <div className="flex size-full flex-col justify-between bg-violet-300 p-5">
                             <h1 className="bento-title special-font max-w-64 text-black">M<b>o</b>re co<b>m</b>ing s<b>o</b>on!</h1>
 
-                            <TiLocationArrow className="m-5 scale-[5] self-end"/>
+                            <TiLocationArrow className="m-5 scale-[5] self-end" />
                         </div>
                     </BentoTilt>
 
                     <BentoTilt className="bento-tilt_2">
-                        <video 
+                        <video
                             src="https://ik.imagekit.io/spwnmf8ha/zentry/videos/feature-5.webm/ik-video.mp4"
                             loop
                             muted
