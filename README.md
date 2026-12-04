@@ -1,17 +1,52 @@
-# React + Vite
+# Zentry – Gaming Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A visually immersive gaming website inspired by modern gaming experiences, featuring bold typography, interactive sections, smooth animations, and creative visual storytelling.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [Zentry Gaming Website](https://zentry-gaming-website-v1.netlify.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📸 Screenshots
 
-## React Compiler
+Add your screenshots inside the `screenshots` folder in the project root.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Homepage
 
-## Expanding the ESLint configuration
+![Zentry Homepage](/public/screenshots/screenshot-1.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Zentry-gaming-webiste
+### About Section
+
+![Zentry About Section](/public/screenshots/screenshot-2.png)
+
+### Features
+
+![Zentry Gaming Experience](/public/screenshots/screenshot-3.png)
+
+### Story
+
+![Zentry Gaming Experience](/public/screenshots/screenshot-4.png)
+
+### Contact / Footer
+
+![Zentry Footer](/public/screenshots/screenshot-5.png)
+
+## ✨ Features
+
+- Modern and immersive gaming-inspired UI.
+- Creative layouts and visual storytelling.
+- Smooth scrolling and interactive animations.
+- Responsive design for different screen sizes.
+- Engaging typography and visual effects.
+- Interactive navigation and website sections.
+
+## 🛠️ Tech Stack
+
+Update this list to match the technologies actually used in your project.
+
+- HTML5
+- CSS3 / SCSS
+- JavaScript
+- React
+- Tailwind CSS
+- GSAP
+- Vite
+
+
